@@ -1,12 +1,48 @@
 <!DOCTYPE html>
 <html>
-<head><style>body{
-       background-color: #87ceeb;
-color: #222222}</style>
-<title>fun</title>
     <body>
-  </head><h1>hi</h1>
-<h2>I&nbsp;want&nbsp;to&nbsp;share&nbsp;with&nbsp;you</h2>
-<iframe width="560" height="315" src=
-</html>"https://www.youtube.com/embed/dQw4w9WgXcQ?si=hNwDDDWV5AtD0fjs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <style>body{
+       background-color: #0F4C81;
+       color: #FFFFFF}</style>
+<title>it is a fun website</title>
+
+</head><h1>hi</h1>
+ <h2>it is a fun website to play</h2>
+<iframe width="800" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=q02p4O1N7PB4qT1k&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <meta charset="UTF-8">
+
+
+  <div class="center-screen">
+    <!-- 用來顯示隨機字眼的地方 -->
+    <div id="result-text">請按下方按鈕</div>
+
+    <!-- 點擊後觸發 showRandomWord() 函式 -->
+    <button class="big-btn" onclick="showRandomWord()">抽一個！</button>
+      <style>.big-btn{padding: 16px 32px;
+       font-size: 20px
+        cursor; pointer:}
+      </style>
+  </div>
+
+  <script>
+    // 1. 在這裡設定你預定的字眼（可自由增減）
+    const words = [
+       "AR",
+       "SAR",
+      "SR",
+      "RR",
+       "R",
+      "C",
+    ];
+
+    // 2. 隨機抽取並顯示的函式
+    function showRandomWord() {
+      const randomIndex = Math.floor(Math.random() * words.length);
+      document.getElementById("result-text").textContent = words[randomIndex];
+    }
+  </script>
+
+
 </body>
+</html>
+
